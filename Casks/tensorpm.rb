@@ -1,6 +1,6 @@
 cask "tensorpm" do
-  version "1.46.7"
-  sha256 "40d36648eb86f2951511e29251e9b9dabcf4cc95ed2638f42be28c34585ab0fb"
+  version "1.46.8"
+  sha256 "bfeb614370db3e9b499f9e9f9d13c441d0bdab9cd5be3ec91471efa54bd1df51"
 
   url "https://github.com/Neo552/TensorPM-Releases/releases/download/v#{version}/TensorPM-macOS.dmg",
       verified: "github.com/Neo552/TensorPM-Releases/"
